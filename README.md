@@ -199,6 +199,7 @@ _工具包，通用脚本_
 *   [Percona Toolkit](https://www.percona.com/software/percona-toolkit) - 一个先进的命令行工具集，用于执行对于 MySQL 服务器和系统过于困难或复杂的任务。
 *   [openark kit](http://code.openark.org/forge/openark-kit) - 一组实用的工具，解决日常的维护工作，包括一些复杂的或需徒手操作的，用 Python 语言编写。
 *   [UnDROP](https://twindb.com/undrop-tool-for-innodb/) - 一个用来恢复删除或损坏的 InnoDB 表中数据的工具。
+*   [planetscale-mysql-status-mcp](https://github.com/theluckystrike/planetscale-mysql-status-mcp) - 零 API Key 的 MCP 服务器，用于实时查询 PlanetScale MySQL 与 Vitess 的区域运行状态、组件健康度及维护窗口。
 
 # 资源
 
